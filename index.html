@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Make a FAQ chat box for your shop's website</title>
+<meta name="description" content="Write your shop's questions and answers, test the chat, and copy one snippet into your website. No account, no server and no AI.">
+<link rel="canonical" href="https://botsale.github.io/">
+<meta property="og:title" content="Make a FAQ chat box for your shop's website">
+<meta property="og:description" content="Write questions and answers, test the chat, copy one snippet. No server and no AI.">
+<meta property="og:url" content="https://botsale.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M3 4h26v10a4.3 4.3 0 0 1-8.7 0 4.3 4.3 0 0 1-8.6 0 4.3 4.3 0 0 1-8.7 0z' fill='%23c8323c'/%3E%3Cpath d='M11.7 4h8.6v10a4.3 4.3 0 0 1-8.6 0z' fill='%23fff'/%3E%3Cpath d='M5 19h22v10H5z' fill='%2317603a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="awning" aria-hidden="true"></div>
+<header><h1>FAQ chat for your shop</h1><p>Write the answers once, then paste one snippet into your website. It is not AI. It matches words in the visitor's question and only gives answers from your list.</p></header>
+<main>
+<form id="form" autocomplete="off">
+<h2>Questions and answers</h2>
+<div id="items"></div>
+<button type="button" id="add">Add a question</button>
+<h2>When nothing matches</h2>
+<label for="fallback">Message</label><input id="fallback" maxlength="500">
+<label for="contact">Contact</label><input id="contact" maxlength="300" aria-describedby="chelp"><p class="help" id="chelp">An email address, phone number or https link becomes clickable. Anyone who sees your site can read it.</p>
+<h2>Look</h2>
+<label for="name">Chat title</label><input id="name" maxlength="60">
+<label for="welcome">First message</label><input id="welcome" maxlength="300">
+<div class="two"><div><label for="color">Colour</label><input type="color" id="color"></div><div><label for="side">Corner of the page</label><select id="side"><option value="right">Bottom right</option><option value="left">Bottom left</option></select></div></div>
+<button type="button" id="reset">Start again</button>
+</form>
+<div class="right">
+<h2>Try it</h2>
+<div id="preview"></div>
+<h2>Put it on your site</h2>
+<ul id="problems" role="status"></ul>
+<label for="code">Snippet</label>
+<textarea id="code" rows="7" readonly spellcheck="false"></textarea>
+<div class="acts"><button type="button" class="main" id="copy">Copy snippet</button><span id="copied" role="status"></span></div>
+<p>Paste it as HTML just before <code>&lt;/body&gt;</code>. If you change an answer here, copy the snippet again and replace the old one.</p>
+<p class="help">Some website builders block custom code or limit it to paid plans, and sites with a strict content security policy block inline scripts. The chat keeps no record of what visitors ask.</p>
+</div>
+</main>
+<footer><p>Your draft is saved only in this browser. <a href="https://github.com/botsale/botsale.github.io">Code on GitHub</a>, MIT license.</p></footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
