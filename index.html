@@ -12,8 +12,16 @@
 <meta property="og:url" content="https://botsale.github.io/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M3 4h26v10a4.3 4.3 0 0 1-8.7 0 4.3 4.3 0 0 1-8.6 0 4.3 4.3 0 0 1-8.7 0z' fill='%23c8323c'/%3E%3Cpath d='M11.7 4h8.6v10a4.3 4.3 0 0 1-8.6 0z' fill='%23fff'/%3E%3Cpath d='M5 19h22v10H5z' fill='%2317603a'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="guide.css">
+<script src="guide.js" defer></script>
 </head>
 <body>
+<!-- guide:bar -->
+<div class="gd-bar" role="navigation" aria-label="About this site">
+<p><strong>botsale</strong> <span>Make a small question-and-answer chat box for your shop’s website.</span></p>
+<div><button type="button" data-goto="gd-what">What it is</button><button type="button" data-goto="gd-how">How it works</button><button type="button" data-goto="gd-examples">Examples</button><button type="button" data-goto="gd-questions">Questions</button><a href="https://github.com/botsale/botsale.github.io">GitHub</a></div>
+</div>
+<!-- /guide:bar -->
 <div class="awning" aria-hidden="true"></div>
 <header><h1>FAQ chat for your shop</h1><p>Write the answers once, then paste one snippet into your website. It is not AI. It matches words in the visitor's question and only gives answers from your list.</p></header>
 <main>
@@ -42,6 +50,30 @@
 <p class="help">Some website builders block custom code or limit it to paid plans, and sites with a strict content security policy block inline scripts. The chat keeps no record of what visitors ask.</p>
 </div>
 </main>
+<!-- guide -->
+<div class="gd" role="region" aria-label="Guide">
+<div class="gd-sec" id="gd-what" tabindex="-1"><h2>What is an FAQ chat box?</h2><div>
+<p class="gd-lead">An FAQ chat box sits in the corner of a website and answers the questions customers ask all day: when are you open, do you deliver, how do I return something? Visitors type in their own words instead of hunting for the right page.</p>
+<p>This one is deliberately simple. It is not AI and it can’t make anything up. It compares the words in a question with the list you wrote and shows your answer. If nothing fits, it says so and gives your contact details. You get one snippet to paste into your site, with no account and no monthly fee.</p>
+<h3>Who it’s for</h3>
+<ul><li>Small shops with a website and no support team</li><li>Cafés, salons and repair shops</li><li>Site builders who need something light for a client</li></ul></div></div>
+<div class="gd-sec" id="gd-how" tabindex="-1"><h2>How it works</h2>
+<ol><li><h3>Write the questions</h3><p>Start with the five things customers ask most, and answer them in a sentence or two.</p></li>
+<li><h3>Add other words</h3><p>List what people might type instead. For returns: refund, exchange, send back, broken.</p></li>
+<li><h3>Test it</h3><p>Type into the preview the way a customer would. Add words where it misses.</p></li>
+<li><h3>Paste the snippet</h3><p>Copy it and place it just before <code>&lt;/body&gt;</code>. Copy it again whenever you change an answer.</p></li></ol></div>
+<div class="gd-sec" id="gd-examples" tabindex="-1"><h2>Examples</h2><div class="gd-exs">
+<div class="gd-ex"><h3>A customer’s own words</h3><p class="gd-l">You enter</p><pre tabindex="0">“can I get a refund for a broken mug”</pre><p class="gd-l">You get</p><pre class="gd-out" tabindex="0">Matches: How do I return something?</pre><p>The match comes from “refund” and “broken” in the list of other words.</p></div>
+<div class="gd-ex"><h3>Something you didn’t cover</h3><p class="gd-l">You enter</p><pre tabindex="0">“do you sell gift cards”</pre><p class="gd-l">You get</p><pre class="gd-out" tabindex="0">No match. The visitor sees your message and contact details.</pre><p>If customers mention a question you missed, add it to your list.</p></div></div></div>
+<div class="gd-sec" id="gd-questions" tabindex="-1"><h2>Questions</h2><div>
+<h3>Will it work on my website builder?</h3>
+<p>It works wherever you can paste custom HTML. Some builders block that or keep it for paid plans, so check before you spend time on the answers.</p>
+<h3>Can I see what visitors ask?</h3>
+<p>No. The chat keeps no record and sends nothing anywhere.</p>
+<h3>Does it understand spelling mistakes?</h3>
+<p>No. It matches whole words, so add common misspellings to the other words box.</p></div></div>
+</div>
+<!-- /guide -->
 <footer><p>Your draft is saved only in this browser. <a href="https://github.com/botsale/botsale.github.io">Code on GitHub</a>, MIT license.</p></footer>
 <script type="module" src="app.js"></script>
 </body>
